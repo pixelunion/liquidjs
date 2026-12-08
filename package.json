@@ -62,7 +62,7 @@
     "jsdom": "^11.5.1",
     "mocha": "^5.2.0",
     "mock-fs": "^4.4.1",
-    "nyc": "^13.0.1",
+    "nyc": "^18.0.0",
     "regenerator-runtime": "^0.12.1",
     "rollup": "^0.64.1",
     "rollup-plugin-alias": "^1.4.0",
